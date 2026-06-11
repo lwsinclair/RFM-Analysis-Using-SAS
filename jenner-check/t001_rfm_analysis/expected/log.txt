@@ -1,0 +1,73 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA CUSTOMER
+
+NOTE: Processing inline DATALINES (73 lines)
+
+NOTE: Read 73 rows from DATALINES.
+NOTE: Wrote CUSTOMER (73 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=CUSTOMER
+
+NOTE: PROC PRINT completed: 73 observations printed, 3 variables
+NOTE: PROC CONTENTS data=CUSTOMER
+
+NOTE: PROC CONTENTS completed: 73 observations, 3 variables
+NOTE: PROC SQL 
+
+NOTE: Table R1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA R2
+
+
+NOTE: Read 15 rows from R1.
+NOTE: Wrote R2 (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA R3
+
+
+NOTE: Read 15 rows from R2.
+NOTE: Wrote R3 (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_recency_score.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Table F1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA F2
+
+
+NOTE: Read 15 rows from F1.
+NOTE: Wrote F2 (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table M1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA M2
+
+
+NOTE: Read 15 rows from M1.
+NOTE: Wrote M2 (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table RFM created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=RFM
+
+NOTE: PROC PRINT completed: 15 observations printed, 4 variables

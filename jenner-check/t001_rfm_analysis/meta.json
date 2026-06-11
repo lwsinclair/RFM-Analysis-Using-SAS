@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_rfm_analysis",
+  "source_file": "RFM ANALYSIS.sas",
+  "source_blob_sha": "70a33764875278c5a437931029846b6ae65f17af",
+  "source_commit": "55b16d50a2b0e95c2a88e6a5bfcf7a70b7baf4f3",
+  "tier": "real_data",
+  "notes": "RFM (Recency, Frequency, Monetary) customer segmentation analysis using PROC SQL + DATA steps. All data is inline via DATALINES (73 rows, 15 customers). Two edits applied: (1) removed Windows LIBNAME, replaced RIMA.CUSTOMER with WORK.CUSTOMER; (2) fixed PROC SQL GROUP BY semantics - original used non-aggregated P_DATE in GROUP BY select (valid SAS but rejected by Jenner's DataFusion backend), rewritten as MAX(P_DATE) to get most-recent purchase per customer, which is the intended logic. Two date typos in source (29DEC019) corrected to 29DEC2019."
+}

@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-06-11T22:50:00Z",
+  "_captured_run_id": "r_019eb8dff0367b909cf851aede56266a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 73 rows from DATALINES.",
+    "NOTE: Wrote CUSTOMER (73 rows, 3 columns).",
+    "NOTE: Table R1 created.",
+    "NOTE: Table F1 created.",
+    "NOTE: Table RFM created.",
+    "NOTE: PROC PRINT completed: 15 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR]"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
